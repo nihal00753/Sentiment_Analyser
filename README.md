@@ -8,7 +8,7 @@
 ![Accuracy](https://img.shields.io/badge/Test%20Accuracy-84.98%25-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)
 
-A binary sentiment classifier that determines whether a movie review is **Positive** or **Negative**. Built from scratch using a Bidirectional LSTM trained on the IMDB 50k dataset, with an interactive Streamlit web app for real-time inference.
+A binary sentiment classifier that determines whether a movie review is **Positive** or **Negative**. Built from scratch using a Bidirectional LSTM trained on the IMDB 50k dataset.
 
 ---
 
